@@ -105,9 +105,13 @@ class VersionMonitor:
         Returns: 1 if version1 > version2, -1 if version1 < version2, 0 if equal
         """
         try:
+            # Remove 'v' prefix if present
+            v1_clean = version1.lstrip('v').lstrip('V')
+            v2_clean = version2.lstrip('v').lstrip('V')
+            
             # Split versions by dots and compare each part
-            v1_parts = [int(x) for x in version1.split('.')]
-            v2_parts = [int(x) for x in version2.split('.')]
+            v1_parts = [int(x) for x in v1_clean.split('.')]
+            v2_parts = [int(x) for x in v2_clean.split('.')]
             
             # Pad shorter version with zeros
             max_len = max(len(v1_parts), len(v2_parts))
@@ -278,10 +282,48 @@ class VersionMonitor:
             logger.error(f"Error during docker login: {e}", exc_info=True)
             return False
     
+    def docker_compose_down(self) -> bool:
+        """Stop and remove all containers defined in docker-compose.yml."""
+        try:
+            logger.info("Running docker compose down...")
+            
+            result = subprocess.run(
+                ['sudo', 'docker', 'compose', 'down'],
+                capture_output=True,
+                text=True,
+                timeout=120
+            )
+            
+            if result.returncode == 0:
+                logger.info("Docker Compose down successful")
+                if result.stdout:
+                    for line in result.stdout.strip().split('\n'):
+                        if line:
+                            logger.info(f"  {line}")
+                return True
+            else:
+                logger.warning(f"Docker Compose down returned code {result.returncode}")
+                if result.stderr:
+                    logger.warning(f"  {result.stderr.strip()}")
+                # Continue anyway as services might not be running
+                return True
+        
+        except subprocess.TimeoutExpired:
+            logger.error("Docker Compose down command timed out")
+            return False
+        except Exception as e:
+            logger.error(f"Error running docker compose down: {e}", exc_info=True)
+            return False
+    
     def run_docker_compose(self) -> bool:
         """Run docker-compose up to deploy services."""
         try:
-            # Login to registry first
+            # Stop existing services first
+            if not self.docker_compose_down():
+                logger.error("Docker compose down failed. Aborting deployment.")
+                return False
+            
+            # Login to registry
             if not self.docker_login():
                 logger.error("Docker registry login failed. Aborting deployment.")
                 return False
