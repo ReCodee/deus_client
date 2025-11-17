@@ -1,0 +1,945 @@
+2025-11-16 16:03:53,358 - INFO - Initialized VersionMonitor
+2025-11-16 16:03:53,358 - INFO - Base URL: http://localhost:8000
+2025-11-16 16:03:53,358 - INFO - Check interval: 600 seconds
+2025-11-16 16:03:53,358 - INFO - Starting Version Monitor
+2025-11-16 16:03:53,358 - INFO - Will check every 10.0 minutes
+2025-11-16 16:03:53,358 - INFO - === Check cycle started at 2025-11-16 16:03:53.358969 ===
+2025-11-16 16:03:53,359 - INFO - Loaded 3 stored versions
+2025-11-16 16:03:53,359 - INFO - Fetching versions from http://localhost:8000/get-versions
+2025-11-16 16:03:53,361 - ERROR - Error fetching versions: HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /get-versions (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x714a050f4f20>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2025-11-16 16:03:53,361 - WARNING - No versions fetched from API, skipping this cycle
+2025-11-16 16:03:53,361 - INFO - Sleeping for 10.0 minutes...
+2025-11-16 16:04:42,817 - INFO - Received shutdown signal (Ctrl+C)
+2025-11-16 16:04:42,817 - INFO - Stopping Version Monitor
+2025-11-16 16:05:06,762 - INFO - Initialized VersionMonitor
+2025-11-16 16:05:06,762 - INFO - Base URL: http://localhost:8000
+2025-11-16 16:05:06,762 - INFO - Check interval: 600 seconds
+2025-11-16 16:05:06,762 - INFO - Starting Version Monitor
+2025-11-16 16:05:06,762 - INFO - Will check every 10.0 minutes
+2025-11-16 16:05:06,762 - INFO - === Check cycle started at 2025-11-16 16:05:06.762510 ===
+2025-11-16 16:05:06,762 - INFO - Loaded 3 stored versions
+2025-11-16 16:05:06,762 - INFO - Fetching versions from http://localhost:8000/get-latest-versions
+2025-11-16 16:05:06,764 - ERROR - Error fetching versions: HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /get-latest-versions (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x70a0b94f4b90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2025-11-16 16:05:06,764 - WARNING - No versions fetched from API, skipping this cycle
+2025-11-16 16:05:06,764 - INFO - Sleeping for 10.0 minutes...
+2025-11-16 16:05:36,709 - INFO - Received shutdown signal (Ctrl+C)
+2025-11-16 16:05:36,709 - INFO - Stopping Version Monitor
+2025-11-16 16:05:39,131 - INFO - Initialized VersionMonitor
+2025-11-16 16:05:39,131 - INFO - Base URL: http://localhost:8000
+2025-11-16 16:05:39,131 - INFO - Check interval: 600 seconds
+2025-11-16 16:05:39,131 - INFO - Starting Version Monitor
+2025-11-16 16:05:39,131 - INFO - Will check every 10.0 minutes
+2025-11-16 16:05:39,131 - INFO - === Check cycle started at 2025-11-16 16:05:39.131734 ===
+2025-11-16 16:05:39,131 - INFO - Loaded 3 stored versions
+2025-11-16 16:05:39,131 - INFO - Fetching versions from http://localhost:8000/get-latest-versions
+2025-11-16 16:05:39,135 - INFO - Fetched 0 versions from API
+2025-11-16 16:05:39,135 - WARNING - No versions fetched from API, skipping this cycle
+2025-11-16 16:05:39,135 - INFO - Sleeping for 10.0 minutes...
+2025-11-16 16:05:55,053 - INFO - Received shutdown signal (Ctrl+C)
+2025-11-16 16:05:55,053 - INFO - Stopping Version Monitor
+2025-11-16 16:06:17,504 - INFO - Initialized VersionMonitor
+2025-11-16 16:06:17,504 - INFO - Base URL: http://localhost:8000
+2025-11-16 16:06:17,504 - INFO - Check interval: 600 seconds
+2025-11-16 16:06:17,504 - INFO - Starting Version Monitor
+2025-11-16 16:06:17,504 - INFO - Will check every 10.0 minutes
+2025-11-16 16:06:17,504 - INFO - === Check cycle started at 2025-11-16 16:06:17.504819 ===
+2025-11-16 16:06:17,504 - INFO - Loaded 3 stored versions
+2025-11-16 16:06:17,505 - INFO - Fetching versions from http://localhost:8000/get-latest-versions
+2025-11-16 16:06:17,508 - INFO - Fetched 3 versions from API
+2025-11-16 16:06:17,508 - INFO - Update detected for web-service: 2.1.5 -> 2.1.8
+2025-11-16 16:06:17,508 - INFO - Total updates found: 1
+2025-11-16 16:06:17,508 - INFO -   - web-service: 2.1.5 -> 2.1.8
+2025-11-16 16:06:17,508 - INFO - ============================================================
+2025-11-16 16:06:17,508 - INFO - TRIGGERING DEPLOYMENT
+2025-11-16 16:06:17,508 - INFO - ============================================================
+2025-11-16 16:06:17,508 - INFO - Deploying 3 images:
+2025-11-16 16:06:17,508 - INFO -   - api-service: 1.0.0 (myregistry/api-service:1.0.0)
+2025-11-16 16:06:17,508 - INFO -   - web-service: 2.1.8 (myregistry/web-service:2.1.5)
+2025-11-16 16:06:17,508 - INFO -   - database-service: 3.2.1 (myregistry/database-service:3.2.1)
+2025-11-16 16:06:17,508 - INFO - Deployment triggered successfully
+2025-11-16 16:06:17,508 - INFO - ============================================================
+2025-11-16 16:06:17,509 - INFO - Saved 3 versions to versions.json
+2025-11-16 16:06:17,509 - INFO - === Check cycle completed ===
+2025-11-16 16:06:17,509 - INFO - Sleeping for 10.0 minutes...
+2025-11-16 16:06:38,463 - INFO - Received shutdown signal (Ctrl+C)
+2025-11-16 16:06:38,464 - INFO - Stopping Version Monitor
+2025-11-16 16:21:11,975 - INFO - Initialized VersionMonitor
+2025-11-16 16:21:11,975 - INFO - Base URL: http://localhost:8000
+2025-11-16 16:21:11,975 - INFO - Check interval: 600 seconds
+2025-11-16 16:21:11,975 - INFO - Docker network: app-network
+2025-11-16 16:21:11,975 - INFO - Starting Version Monitor
+2025-11-16 16:21:11,975 - INFO - Will check every 10.0 minutes
+2025-11-16 16:21:11,975 - INFO - === Check cycle started at 2025-11-16 16:21:11.975984 ===
+2025-11-16 16:21:11,976 - INFO - Loaded 3 stored versions
+2025-11-16 16:21:11,976 - INFO - Fetching versions from http://localhost:8000/get-latest-versions
+2025-11-16 16:21:11,979 - INFO - Fetched 3 versions from API
+2025-11-16 16:21:11,979 - INFO - No updates detected
+2025-11-16 16:21:11,979 - INFO - === Check cycle completed ===
+2025-11-16 16:21:11,980 - INFO - Sleeping for 10.0 minutes...
+2025-11-16 16:21:14,815 - INFO - Received shutdown signal (Ctrl+C)
+2025-11-16 16:21:14,815 - INFO - Stopping Version Monitor
+2025-11-16 16:23:26,281 - INFO - Initialized VersionMonitor
+2025-11-16 16:23:26,282 - INFO - Base URL: http://localhost:8000
+2025-11-16 16:23:26,282 - INFO - Check interval: 600 seconds
+2025-11-16 16:23:26,282 - INFO - Docker network: app-network
+2025-11-16 16:23:26,282 - INFO - Starting Version Monitor
+2025-11-16 16:23:26,282 - INFO - Will check every 10.0 minutes
+2025-11-16 16:23:26,282 - INFO - === Check cycle started at 2025-11-16 16:23:26.282233 ===
+2025-11-16 16:23:26,282 - INFO - Loaded 3 stored versions
+2025-11-16 16:23:26,282 - INFO - Fetching versions from http://localhost:8000/get-latest-versions
+2025-11-16 16:23:26,285 - INFO - Fetched 1 versions from API
+2025-11-16 16:23:26,286 - INFO - New image detected: nginx (version 1.29.3)
+2025-11-16 16:23:26,286 - INFO - Total updates found: 1
+2025-11-16 16:23:26,286 - INFO -   - nginx: none -> 1.29.3
+2025-11-16 16:23:26,286 - INFO - ============================================================
+2025-11-16 16:23:26,286 - INFO - TRIGGERING DEPLOYMENT
+2025-11-16 16:23:26,286 - INFO - ============================================================
+2025-11-16 16:23:26,286 - INFO - Deploying 1 images:
+2025-11-16 16:23:26,286 - INFO -   - nginx: 1.29.3 (nginx:v1.29.3)
+2025-11-16 16:23:26,286 - INFO - Step 1: Generating docker-compose.yml from template...
+2025-11-16 16:23:26,286 - INFO - Read dummy template from docker-compose.dummy.yml
+2025-11-16 16:23:26,286 - WARNING - Placeholder '${nginx}' not found in dummy file
+2025-11-16 16:23:26,286 - INFO - Generated docker-compose.yml successfully
+2025-11-16 16:23:26,286 - INFO - Step 2: Running docker-compose up...
+2025-11-16 16:23:26,286 - INFO - Running docker-compose up -d...
+2025-11-16 16:23:26,287 - ERROR - docker-compose command not found. Is Docker Compose installed?
+2025-11-16 16:23:26,287 - ERROR - Failed to run docker-compose. Deployment incomplete.
+2025-11-16 16:23:26,287 - INFO - ============================================================
+2025-11-16 16:23:26,287 - INFO - === Check cycle completed ===
+2025-11-16 16:23:26,287 - INFO - Sleeping for 10.0 minutes...
+2025-11-16 16:23:33,027 - INFO - Received shutdown signal (Ctrl+C)
+2025-11-16 16:23:33,027 - INFO - Stopping Version Monitor
+2025-11-16 16:24:10,613 - INFO - Initialized VersionMonitor
+2025-11-16 16:24:10,613 - INFO - Base URL: http://localhost:8000
+2025-11-16 16:24:10,614 - INFO - Check interval: 600 seconds
+2025-11-16 16:24:10,614 - INFO - Docker network: app-network
+2025-11-16 16:24:10,614 - INFO - Starting Version Monitor
+2025-11-16 16:24:10,614 - INFO - Will check every 10.0 minutes
+2025-11-16 16:24:10,614 - INFO - === Check cycle started at 2025-11-16 16:24:10.614209 ===
+2025-11-16 16:24:10,614 - INFO - Loaded 3 stored versions
+2025-11-16 16:24:10,614 - INFO - Fetching versions from http://localhost:8000/get-latest-versions
+2025-11-16 16:24:10,618 - INFO - Fetched 1 versions from API
+2025-11-16 16:24:10,618 - INFO - New image detected: nginx (version 1.29.3)
+2025-11-16 16:24:10,618 - INFO - Total updates found: 1
+2025-11-16 16:24:10,618 - INFO -   - nginx: none -> 1.29.3
+2025-11-16 16:24:10,618 - INFO - ============================================================
+2025-11-16 16:24:10,619 - INFO - TRIGGERING DEPLOYMENT
+2025-11-16 16:24:10,619 - INFO - ============================================================
+2025-11-16 16:24:10,619 - INFO - Deploying 1 images:
+2025-11-16 16:24:10,619 - INFO -   - nginx: 1.29.3 (nginx:v1.29.3)
+2025-11-16 16:24:10,619 - INFO - Step 1: Generating docker-compose.yml from template...
+2025-11-16 16:24:10,619 - INFO - Read dummy template from docker-compose.dummy.yml
+2025-11-16 16:24:10,619 - INFO - Replaced 1 occurrence(s) of '${nginx}' with 'nginx:v1.29.3'
+2025-11-16 16:24:10,619 - INFO - Generated docker-compose.yml successfully
+2025-11-16 16:24:10,619 - INFO - Step 2: Running docker-compose up...
+2025-11-16 16:24:10,619 - INFO - Running docker-compose up -d...
+2025-11-16 16:24:10,620 - ERROR - docker-compose command not found. Is Docker Compose installed?
+2025-11-16 16:24:10,620 - ERROR - Failed to run docker-compose. Deployment incomplete.
+2025-11-16 16:24:10,620 - INFO - ============================================================
+2025-11-16 16:24:10,620 - INFO - === Check cycle completed ===
+2025-11-16 16:24:10,620 - INFO - Sleeping for 10.0 minutes...
+2025-11-16 16:24:39,759 - INFO - Received shutdown signal (Ctrl+C)
+2025-11-16 16:24:39,760 - INFO - Stopping Version Monitor
+2025-11-16 16:24:42,233 - INFO - Initialized VersionMonitor
+2025-11-16 16:24:42,233 - INFO - Base URL: http://localhost:8000
+2025-11-16 16:24:42,233 - INFO - Check interval: 600 seconds
+2025-11-16 16:24:42,233 - INFO - Docker network: app-network
+2025-11-16 16:24:42,233 - INFO - Starting Version Monitor
+2025-11-16 16:24:42,233 - INFO - Will check every 10.0 minutes
+2025-11-16 16:24:42,233 - INFO - === Check cycle started at 2025-11-16 16:24:42.233806 ===
+2025-11-16 16:24:42,233 - INFO - Loaded 3 stored versions
+2025-11-16 16:24:42,233 - INFO - Fetching versions from http://localhost:8000/get-latest-versions
+2025-11-16 16:24:42,237 - INFO - Fetched 1 versions from API
+2025-11-16 16:24:42,237 - INFO - New image detected: nginx (version 1.29.3)
+2025-11-16 16:24:42,237 - INFO - Total updates found: 1
+2025-11-16 16:24:42,237 - INFO -   - nginx: none -> 1.29.3
+2025-11-16 16:24:42,237 - INFO - ============================================================
+2025-11-16 16:24:42,237 - INFO - TRIGGERING DEPLOYMENT
+2025-11-16 16:24:42,237 - INFO - ============================================================
+2025-11-16 16:24:42,237 - INFO - Deploying 1 images:
+2025-11-16 16:24:42,237 - INFO -   - nginx: 1.29.3 (nginx:v1.29.3)
+2025-11-16 16:24:42,237 - INFO - Step 1: Generating docker-compose.yml from template...
+2025-11-16 16:24:42,237 - INFO - Read dummy template from docker-compose.dummy.yml
+2025-11-16 16:24:42,237 - INFO - Replaced 1 occurrence(s) of '${nginx}' with 'nginx:v1.29.3'
+2025-11-16 16:24:42,238 - INFO - Generated docker-compose.yml successfully
+2025-11-16 16:24:42,238 - INFO - Step 2: Running docker-compose up...
+2025-11-16 16:24:42,238 - INFO - Running docker-compose up -d...
+2025-11-16 16:24:42,238 - ERROR - docker-compose command not found. Is Docker Compose installed?
+2025-11-16 16:24:42,238 - ERROR - Failed to run docker-compose. Deployment incomplete.
+2025-11-16 16:24:42,238 - INFO - ============================================================
+2025-11-16 16:24:42,238 - INFO - === Check cycle completed ===
+2025-11-16 16:24:42,238 - INFO - Sleeping for 10.0 minutes...
+2025-11-16 16:24:45,173 - INFO - Received shutdown signal (Ctrl+C)
+2025-11-16 16:24:45,174 - INFO - Stopping Version Monitor
+2025-11-16 16:25:18,097 - INFO - Initialized VersionMonitor
+2025-11-16 16:25:18,097 - INFO - Base URL: http://localhost:8000
+2025-11-16 16:25:18,097 - INFO - Check interval: 600 seconds
+2025-11-16 16:25:18,097 - INFO - Docker network: app-network
+2025-11-16 16:25:18,097 - INFO - Starting Version Monitor
+2025-11-16 16:25:18,097 - INFO - Will check every 10.0 minutes
+2025-11-16 16:25:18,097 - INFO - === Check cycle started at 2025-11-16 16:25:18.097798 ===
+2025-11-16 16:25:18,097 - INFO - Loaded 3 stored versions
+2025-11-16 16:25:18,097 - INFO - Fetching versions from http://localhost:8000/get-latest-versions
+2025-11-16 16:25:18,101 - INFO - Fetched 1 versions from API
+2025-11-16 16:25:18,101 - INFO - New image detected: nginx (version 1.29.3)
+2025-11-16 16:25:18,101 - INFO - Total updates found: 1
+2025-11-16 16:25:18,101 - INFO -   - nginx: none -> 1.29.3
+2025-11-16 16:25:18,101 - INFO - ============================================================
+2025-11-16 16:25:18,101 - INFO - TRIGGERING DEPLOYMENT
+2025-11-16 16:25:18,101 - INFO - ============================================================
+2025-11-16 16:25:18,101 - INFO - Deploying 1 images:
+2025-11-16 16:25:18,101 - INFO -   - nginx: 1.29.3 (nginx:v1.29.3)
+2025-11-16 16:25:18,101 - INFO - Step 1: Generating docker-compose.yml from template...
+2025-11-16 16:25:18,101 - INFO - Read dummy template from docker-compose.dummy.yml
+2025-11-16 16:25:18,101 - INFO - Replaced 1 occurrence(s) of '${nginx}' with 'nginx:v1.29.3'
+2025-11-16 16:25:18,102 - INFO - Generated docker-compose.yml successfully
+2025-11-16 16:25:18,102 - INFO - Step 2: Running docker-compose up...
+2025-11-16 16:25:18,102 - INFO - Running docker-compose up -d...
+2025-11-16 16:25:18,102 - ERROR - docker-compose command not found. Is Docker Compose installed?
+2025-11-16 16:25:18,102 - ERROR - Failed to run docker-compose. Deployment incomplete.
+2025-11-16 16:25:18,102 - INFO - ============================================================
+2025-11-16 16:25:18,103 - INFO - === Check cycle completed ===
+2025-11-16 16:25:18,103 - INFO - Sleeping for 10.0 minutes...
+2025-11-16 16:25:50,124 - INFO - Received shutdown signal (Ctrl+C)
+2025-11-16 16:25:50,124 - INFO - Stopping Version Monitor
+2025-11-16 16:30:38,633 - INFO - Initialized VersionMonitor
+2025-11-16 16:30:38,634 - INFO - Base URL: http://localhost:8000
+2025-11-16 16:30:38,634 - INFO - Check interval: 600 seconds
+2025-11-16 16:30:38,634 - INFO - Docker network: app-network
+2025-11-16 16:30:38,634 - INFO - Starting Version Monitor
+2025-11-16 16:30:38,634 - INFO - Will check every 10.0 minutes
+2025-11-16 16:30:38,634 - INFO - === Check cycle started at 2025-11-16 16:30:38.634345 ===
+2025-11-16 16:30:38,634 - INFO - Loaded 3 stored versions
+2025-11-16 16:30:38,634 - INFO - Fetching versions from http://localhost:8000/get-latest-versions
+2025-11-16 16:30:38,638 - INFO - Fetched 1 versions from API
+2025-11-16 16:30:38,638 - INFO - New image detected: nginx (version 1.29.3)
+2025-11-16 16:30:38,638 - INFO - Total updates found: 1
+2025-11-16 16:30:38,638 - INFO -   - nginx: none -> 1.29.3
+2025-11-16 16:30:38,638 - INFO - ============================================================
+2025-11-16 16:30:38,638 - INFO - TRIGGERING DEPLOYMENT
+2025-11-16 16:30:38,638 - INFO - ============================================================
+2025-11-16 16:30:38,638 - INFO - Deploying 1 images:
+2025-11-16 16:30:38,638 - INFO -   - nginx: 1.29.3 (nginx:v1.29.3)
+2025-11-16 16:30:38,638 - INFO - Step 1: Generating docker-compose.yml from template...
+2025-11-16 16:30:38,638 - INFO - Read dummy template from docker-compose.dummy.yml
+2025-11-16 16:30:38,638 - INFO - Replaced 1 occurrence(s) of '${nginx}' with 'nginx:v1.29.3'
+2025-11-16 16:30:38,638 - INFO - Generated docker-compose.yml successfully
+2025-11-16 16:30:38,638 - INFO - Step 2: Running docker-compose up...
+2025-11-16 16:30:38,638 - INFO - Running docker compose up -d with sudo...
+2025-11-16 16:30:43,246 - ERROR - Docker Compose failed with return code 1
+2025-11-16 16:30:43,246 - ERROR - Error: time="2025-11-16T16:30:38+05:30" level=warning msg="/home/abhi/calyb/deus_client/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+ api Pulling 
+ api Error manifest for nginx:v1.29.3 not found: manifest unknown: manifest unknown
+Error response from daemon: manifest for nginx:v1.29.3 not found: manifest unknown: manifest unknown
+2025-11-16 16:30:43,246 - ERROR - Failed to run docker-compose. Deployment incomplete.
+2025-11-16 16:30:43,246 - INFO - ============================================================
+2025-11-16 16:30:43,246 - INFO - === Check cycle completed ===
+2025-11-16 16:30:43,246 - INFO - Sleeping for 10.0 minutes...
+2025-11-16 16:30:57,392 - INFO - Received shutdown signal (Ctrl+C)
+2025-11-16 16:30:57,392 - INFO - Stopping Version Monitor
+2025-11-16 16:32:42,075 - INFO - Initialized VersionMonitor
+2025-11-16 16:32:42,075 - INFO - Base URL: http://localhost:8000
+2025-11-16 16:32:42,075 - INFO - Check interval: 600 seconds
+2025-11-16 16:32:42,075 - INFO - Docker network: app-network
+2025-11-16 16:32:42,075 - INFO - Starting Version Monitor
+2025-11-16 16:32:42,075 - INFO - Will check every 10.0 minutes
+2025-11-16 16:32:42,076 - INFO - === Check cycle started at 2025-11-16 16:32:42.076015 ===
+2025-11-16 16:32:42,076 - INFO - Loaded 3 stored versions
+2025-11-16 16:32:42,076 - INFO - Fetching versions from http://localhost:8000/get-latest-versions
+2025-11-16 16:32:42,079 - INFO - Fetched 1 versions from API
+2025-11-16 16:32:42,079 - INFO - New image detected: nginx (version 1.29.3)
+2025-11-16 16:32:42,079 - INFO - Total updates found: 1
+2025-11-16 16:32:42,079 - INFO -   - nginx: none -> 1.29.3
+2025-11-16 16:32:42,080 - INFO - ============================================================
+2025-11-16 16:32:42,080 - INFO - TRIGGERING DEPLOYMENT
+2025-11-16 16:32:42,080 - INFO - ============================================================
+2025-11-16 16:32:42,080 - INFO - Deploying 1 images:
+2025-11-16 16:32:42,080 - INFO -   - nginx: 1.29.3 (nginx:1.29.3)
+2025-11-16 16:32:42,080 - INFO - Step 1: Generating docker-compose.yml from template...
+2025-11-16 16:32:42,080 - INFO - Read dummy template from docker-compose.dummy.yml
+2025-11-16 16:32:42,080 - INFO - Replaced 1 occurrence(s) of '${nginx}' with 'nginx:1.29.3'
+2025-11-16 16:32:42,080 - INFO - Generated docker-compose.yml successfully
+2025-11-16 16:32:42,080 - INFO - Step 2: Running docker-compose up...
+2025-11-16 16:32:42,080 - INFO - Running docker compose up -d with sudo...
+2025-11-16 16:32:56,134 - ERROR - Docker Compose failed with return code 1
+2025-11-16 16:32:56,134 - ERROR - Error: time="2025-11-16T16:32:42+05:30" level=warning msg="/home/abhi/calyb/deus_client/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+ api Pulling 
+ d7ecded7702a Already exists 
+ 266626526d42 Pulling fs layer 
+ 320b0949be89 Pulling fs layer 
+ d921c57c6a81 Pulling fs layer 
+ 9def903993e4 Pulling fs layer 
+ 52bc359bcbd7 Pulling fs layer 
+ 9def903993e4 Waiting 
+ e2f8e296d9df Pulling fs layer 
+ 52bc359bcbd7 Waiting 
+ e2f8e296d9df Waiting 
+ 266626526d42 Downloading  303.1kB/29.97MB
+ 266626526d42 Downloading  921.3kB/29.97MB
+ d921c57c6a81 Downloading     954B/956B
+ d921c57c6a81 Verifying Checksum 
+ d921c57c6a81 Download complete 
+ 266626526d42 Downloading  1.859MB/29.97MB
+ 320b0949be89 Downloading     628B/628B
+ 320b0949be89 Verifying Checksum 
+ 320b0949be89 Download complete 
+ 266626526d42 Downloading  2.485MB/29.97MB
+ 266626526d42 Downloading  3.098MB/29.97MB
+ 266626526d42 Downloading  4.026MB/29.97MB
+ 266626526d42 Downloading   4.96MB/29.97MB
+ 266626526d42 Downloading  6.205MB/29.97MB
+ 266626526d42 Downloading  6.828MB/29.97MB
+ 266626526d42 Downloading  7.139MB/29.97MB
+ 266626526d42 Downloading  8.073MB/29.97MB
+ 266626526d42 Downloading  8.695MB/29.97MB
+ 266626526d42 Downloading  9.318MB/29.97MB
+ 266626526d42 Downloading  9.941MB/29.97MB
+ 266626526d42 Downloading  10.56MB/29.97MB
+ 266626526d42 Downloading  11.19MB/29.97MB
+ 266626526d42 Downloading  11.81MB/29.97MB
+ 9def903993e4 Downloading     404B/404B
+ 9def903993e4 Verifying Checksum 
+ 9def903993e4 Download complete 
+ 266626526d42 Downloading  12.43MB/29.97MB
+ 52bc359bcbd7 Downloading     953B/1.21kB
+ 52bc359bcbd7 Downloading   1.21kB/1.21kB
+ 52bc359bcbd7 Verifying Checksum 
+ 52bc359bcbd7 Download complete 
+ 266626526d42 Downloading  13.05MB/29.97MB
+ 266626526d42 Downloading  13.67MB/29.97MB
+ 266626526d42 Downloading   14.3MB/29.97MB
+ 266626526d42 Downloading  14.92MB/29.97MB
+ 266626526d42 Downloading  15.85MB/29.97MB
+ 266626526d42 Downloading  16.16MB/29.97MB
+ 266626526d42 Downloading  16.78MB/29.97MB
+ 266626526d42 Downloading   17.1MB/29.97MB
+ 266626526d42 Downloading  17.72MB/29.97MB
+ 266626526d42 Downloading  18.34MB/29.97MB
+ 266626526d42 Downloading  18.64MB/29.97MB
+ 266626526d42 Downloading  18.96MB/29.97MB
+ 266626526d42 Downloading  19.56MB/29.97MB
+ 266626526d42 Downloading  20.19MB/29.97MB
+ e2f8e296d9df Downloading     953B/1.398kB
+ e2f8e296d9df Downloading  1.398kB/1.398kB
+ e2f8e296d9df Verifying Checksum 
+ e2f8e296d9df Download complete 
+ 266626526d42 Downloading   20.8MB/29.97MB
+ 266626526d42 Downloading  21.43MB/29.97MB
+ 266626526d42 Downloading  22.35MB/29.97MB
+ 266626526d42 Downloading  22.97MB/29.97MB
+ 266626526d42 Downloading  23.29MB/29.97MB
+ 266626526d42 Downloading  23.91MB/29.97MB
+ 266626526d42 Downloading  24.84MB/29.97MB
+ 266626526d42 Downloading  25.46MB/29.97MB
+ 266626526d42 Downloading   26.4MB/29.97MB
+ 266626526d42 Downloading  27.02MB/29.97MB
+ 266626526d42 Downloading  27.95MB/29.97MB
+ 266626526d42 Downloading  28.88MB/29.97MB
+ 266626526d42 Downloading  29.51MB/29.97MB
+ 266626526d42 Verifying Checksum 
+ 266626526d42 Download complete 
+ 266626526d42 Extracting  327.7kB/29.97MB
+ 266626526d42 Extracting  6.226MB/29.97MB
+ 266626526d42 Extracting  12.45MB/29.97MB
+ 266626526d42 Extracting  20.64MB/29.97MB
+ 266626526d42 Extracting   27.2MB/29.97MB
+ 266626526d42 Extracting  29.97MB/29.97MB
+ 266626526d42 Pull complete 
+ 320b0949be89 Extracting     628B/628B
+ 320b0949be89 Extracting     628B/628B
+ 320b0949be89 Pull complete 
+ d921c57c6a81 Extracting     956B/956B
+ d921c57c6a81 Extracting     956B/956B
+ d921c57c6a81 Pull complete 
+ 9def903993e4 Extracting     404B/404B
+ 9def903993e4 Extracting     404B/404B
+ 9def903993e4 Pull complete 
+ 52bc359bcbd7 Extracting   1.21kB/1.21kB
+ 52bc359bcbd7 Extracting   1.21kB/1.21kB
+ 52bc359bcbd7 Pull complete 
+ e2f8e296d9df Extracting  1.398kB/1.398kB
+ e2f8e296d9df Extracting  1.398kB/1.398kB
+ e2f8e296d9df Pull complete 
+ api Pulled 
+ Network deus_client_app-network  Creating
+ Network deus_client_app-network  Created
+ Container nginx  Creating
+ Container nginx  Created
+ Container nginx  Starting
+Error response from daemon: failed to set up container networking: driver failed programming external connectivity on endpoint nginx (8d198ceab0eef6b57fa150d2b1176e6da3beba703af568124733c7c29982140e): failed to bind host port for 0.0.0.0:8000:172.18.0.2:8000/tcp: address already in use
+2025-11-16 16:32:56,134 - ERROR - Failed to run docker-compose. Deployment incomplete.
+2025-11-16 16:32:56,134 - INFO - ============================================================
+2025-11-16 16:32:56,135 - INFO - === Check cycle completed ===
+2025-11-16 16:32:56,135 - INFO - Sleeping for 10.0 minutes...
+2025-11-16 16:33:00,540 - INFO - Received shutdown signal (Ctrl+C)
+2025-11-16 16:33:00,541 - INFO - Stopping Version Monitor
+2025-11-16 16:33:11,776 - INFO - Initialized VersionMonitor
+2025-11-16 16:33:11,776 - INFO - Base URL: http://localhost:8000
+2025-11-16 16:33:11,776 - INFO - Check interval: 600 seconds
+2025-11-16 16:33:11,776 - INFO - Docker network: app-network
+2025-11-16 16:33:11,777 - INFO - Starting Version Monitor
+2025-11-16 16:33:11,777 - INFO - Will check every 10.0 minutes
+2025-11-16 16:33:11,777 - INFO - === Check cycle started at 2025-11-16 16:33:11.777153 ===
+2025-11-16 16:33:11,777 - INFO - Loaded 3 stored versions
+2025-11-16 16:33:11,777 - INFO - Fetching versions from http://localhost:8000/get-latest-versions
+2025-11-16 16:33:11,780 - INFO - Fetched 1 versions from API
+2025-11-16 16:33:11,780 - INFO - New image detected: nginx (version 1.29.3)
+2025-11-16 16:33:11,780 - INFO - Total updates found: 1
+2025-11-16 16:33:11,780 - INFO -   - nginx: none -> 1.29.3
+2025-11-16 16:33:11,781 - INFO - ============================================================
+2025-11-16 16:33:11,781 - INFO - TRIGGERING DEPLOYMENT
+2025-11-16 16:33:11,781 - INFO - ============================================================
+2025-11-16 16:33:11,781 - INFO - Deploying 1 images:
+2025-11-16 16:33:11,781 - INFO -   - nginx: 1.29.3 (nginx:1.29.3)
+2025-11-16 16:33:11,781 - INFO - Step 1: Generating docker-compose.yml from template...
+2025-11-16 16:33:11,781 - INFO - Read dummy template from docker-compose.dummy.yml
+2025-11-16 16:33:11,781 - INFO - Replaced 1 occurrence(s) of '${nginx}' with 'nginx:1.29.3'
+2025-11-16 16:33:11,781 - INFO - Generated docker-compose.yml successfully
+2025-11-16 16:33:11,781 - INFO - Step 2: Running docker-compose up...
+2025-11-16 16:33:11,781 - INFO - Running docker compose up -d with sudo...
+2025-11-16 16:33:12,181 - ERROR - Docker Compose failed with return code 1
+2025-11-16 16:33:12,181 - ERROR - Error: time="2025-11-16T16:33:11+05:30" level=warning msg="/home/abhi/calyb/deus_client/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+ Container nginx  Starting
+Error response from daemon: failed to set up container networking: driver failed programming external connectivity on endpoint nginx (c3e1d4c4a2f2a5e39025bc4035060c04c2457eab855736cd44cc8bc38eab2d4e): failed to bind host port for 0.0.0.0:8000:172.18.0.2:8000/tcp: address already in use
+2025-11-16 16:33:12,181 - ERROR - Failed to run docker-compose. Deployment incomplete.
+2025-11-16 16:33:12,181 - INFO - ============================================================
+2025-11-16 16:33:12,181 - INFO - === Check cycle completed ===
+2025-11-16 16:33:12,181 - INFO - Sleeping for 10.0 minutes...
+2025-11-16 16:33:39,599 - INFO - Received shutdown signal (Ctrl+C)
+2025-11-16 16:33:39,600 - INFO - Stopping Version Monitor
+2025-11-16 16:33:52,364 - INFO - Initialized VersionMonitor
+2025-11-16 16:33:52,364 - INFO - Base URL: http://localhost:8000
+2025-11-16 16:33:52,365 - INFO - Check interval: 600 seconds
+2025-11-16 16:33:52,365 - INFO - Docker network: app-network
+2025-11-16 16:33:52,365 - INFO - Starting Version Monitor
+2025-11-16 16:33:52,365 - INFO - Will check every 10.0 minutes
+2025-11-16 16:33:52,365 - INFO - === Check cycle started at 2025-11-16 16:33:52.365168 ===
+2025-11-16 16:33:52,365 - INFO - Loaded 3 stored versions
+2025-11-16 16:33:52,365 - INFO - Fetching versions from http://localhost:8000/get-latest-versions
+2025-11-16 16:33:52,368 - INFO - Fetched 1 versions from API
+2025-11-16 16:33:52,368 - INFO - New image detected: nginx (version 1.29.3)
+2025-11-16 16:33:52,368 - INFO - Total updates found: 1
+2025-11-16 16:33:52,368 - INFO -   - nginx: none -> 1.29.3
+2025-11-16 16:33:52,368 - INFO - ============================================================
+2025-11-16 16:33:52,368 - INFO - TRIGGERING DEPLOYMENT
+2025-11-16 16:33:52,368 - INFO - ============================================================
+2025-11-16 16:33:52,368 - INFO - Deploying 1 images:
+2025-11-16 16:33:52,368 - INFO -   - nginx: 1.29.3 (nginx:1.29.3)
+2025-11-16 16:33:52,368 - INFO - Step 1: Generating docker-compose.yml from template...
+2025-11-16 16:33:52,368 - INFO - Read dummy template from docker-compose.dummy.yml
+2025-11-16 16:33:52,368 - INFO - Replaced 1 occurrence(s) of '${nginx}' with 'nginx:1.29.3'
+2025-11-16 16:33:52,369 - INFO - Generated docker-compose.yml successfully
+2025-11-16 16:33:52,369 - INFO - Step 2: Running docker-compose up...
+2025-11-16 16:33:52,369 - INFO - Running docker compose up -d with sudo...
+2025-11-16 16:33:52,824 - INFO - Docker Compose deployment successful
+2025-11-16 16:33:52,824 - INFO - Step 3: Saving new versions...
+2025-11-16 16:33:52,825 - INFO - Saved 1 versions to versions.json
+2025-11-16 16:33:52,825 - INFO - Deployment completed successfully!
+2025-11-16 16:33:52,825 - INFO - ============================================================
+2025-11-16 16:33:52,825 - INFO - === Check cycle completed ===
+2025-11-16 16:33:52,825 - INFO - Sleeping for 10.0 minutes...
+2025-11-16 16:34:40,211 - INFO - Received shutdown signal (Ctrl+C)
+2025-11-16 16:34:40,212 - INFO - Stopping Version Monitor
+2025-11-17 04:49:38,071 - INFO - Initialized VersionMonitor
+2025-11-17 04:49:38,072 - INFO - Base URL: http://localhost:8000
+2025-11-17 04:49:38,072 - INFO - Check interval: 600 seconds
+2025-11-17 04:49:38,072 - INFO - Docker network: app-network
+2025-11-17 04:49:38,072 - INFO - Starting Version Monitor
+2025-11-17 04:49:38,072 - INFO - Will check every 10.0 minutes
+2025-11-17 04:49:38,072 - INFO - === Check cycle started at 2025-11-17 04:49:38.072639 ===
+2025-11-17 04:49:38,072 - INFO - Loaded 1 stored versions
+2025-11-17 04:49:38,072 - INFO - Fetching versions from http://localhost:8000/get-latest-versions
+2025-11-17 04:49:38,076 - INFO - Fetched 2 versions from API
+2025-11-17 04:49:38,076 - INFO - New image detected: nm-svc-a (version v1.0.3)
+2025-11-17 04:49:38,076 - INFO - New image detected: nm-svc-b (version v1.0.3)
+2025-11-17 04:49:38,076 - INFO - Total updates found: 2
+2025-11-17 04:49:38,076 - INFO -   - nm-svc-a: none -> v1.0.3
+2025-11-17 04:49:38,076 - INFO -   - nm-svc-b: none -> v1.0.3
+2025-11-17 04:49:38,076 - INFO - ============================================================
+2025-11-17 04:49:38,076 - INFO - TRIGGERING DEPLOYMENT
+2025-11-17 04:49:38,076 - INFO - ============================================================
+2025-11-17 04:49:38,076 - INFO - Deploying 2 images:
+2025-11-17 04:49:38,076 - INFO -   - nm-svc-a: v1.0.3 (asia-south1-docker.pkg.dev/policybazaarpartners/nivesh-mitra/nm-svc-a:v1.0.3)
+2025-11-17 04:49:38,076 - INFO -   - nm-svc-b: v1.0.3 (asia-south1-docker.pkg.dev/policybazaarpartners/nivesh-mitra/nm-svc-b:v1.0.3)
+2025-11-17 04:49:38,076 - INFO - Step 1: Generating docker-compose.yml from template...
+2025-11-17 04:49:38,077 - INFO - Read dummy template from docker-compose.dummy.yml
+2025-11-17 04:49:38,077 - WARNING - Placeholder '${nm-svc-a}' not found in dummy file
+2025-11-17 04:49:38,077 - WARNING - Placeholder '${nm-svc-b}' not found in dummy file
+2025-11-17 04:49:38,077 - INFO - Generated docker-compose.yml successfully
+2025-11-17 04:49:38,077 - INFO - Step 2: Running docker-compose up...
+2025-11-17 04:49:38,077 - INFO - Fetching registry token from http://localhost:8000/get-token
+2025-11-17 04:49:38,078 - INFO - Token fetched successfully, logging into registry...
+2025-11-17 04:49:48,494 - INFO - Received shutdown signal (Ctrl+C)
+2025-11-17 04:49:48,494 - INFO - Stopping Version Monitor
+2025-11-17 04:51:05,935 - INFO - Initialized VersionMonitor
+2025-11-17 04:51:05,935 - INFO - Base URL: http://localhost:8000
+2025-11-17 04:51:05,935 - INFO - Check interval: 600 seconds
+2025-11-17 04:51:05,935 - INFO - Docker network: app-network
+2025-11-17 04:51:05,935 - INFO - Starting Version Monitor
+2025-11-17 04:51:05,935 - INFO - Will check every 10.0 minutes
+2025-11-17 04:51:05,935 - INFO - === Check cycle started at 2025-11-17 04:51:05.935511 ===
+2025-11-17 04:51:05,935 - INFO - Loaded 1 stored versions
+2025-11-17 04:51:05,935 - INFO - Fetching versions from http://localhost:8000/get-latest-versions
+2025-11-17 04:51:05,938 - INFO - Fetched 2 versions from API
+2025-11-17 04:51:05,938 - INFO - New image detected: nm-svc-a (version v1.0.3)
+2025-11-17 04:51:05,938 - INFO - New image detected: nm-svc-b (version v1.0.3)
+2025-11-17 04:51:05,938 - INFO - Total updates found: 2
+2025-11-17 04:51:05,938 - INFO -   - nm-svc-a: none -> v1.0.3
+2025-11-17 04:51:05,938 - INFO -   - nm-svc-b: none -> v1.0.3
+2025-11-17 04:51:05,938 - INFO - ============================================================
+2025-11-17 04:51:05,938 - INFO - TRIGGERING DEPLOYMENT
+2025-11-17 04:51:05,938 - INFO - ============================================================
+2025-11-17 04:51:05,939 - INFO - Deploying 2 images:
+2025-11-17 04:51:05,939 - INFO -   - nm-svc-a: v1.0.3 (asia-south1-docker.pkg.dev/policybazaarpartners/nivesh-mitra/nm-svc-a:v1.0.3)
+2025-11-17 04:51:05,939 - INFO -   - nm-svc-b: v1.0.3 (asia-south1-docker.pkg.dev/policybazaarpartners/nivesh-mitra/nm-svc-b:v1.0.3)
+2025-11-17 04:51:05,939 - INFO - Step 1: Generating docker-compose.yml from template...
+2025-11-17 04:51:05,939 - INFO - Read dummy template from docker-compose.dummy.yml
+2025-11-17 04:51:05,939 - WARNING - Placeholder '${nm-svc-a}' not found in dummy file
+2025-11-17 04:51:05,939 - WARNING - Placeholder '${nm-svc-b}' not found in dummy file
+2025-11-17 04:51:05,939 - INFO - Generated docker-compose.yml successfully
+2025-11-17 04:51:05,939 - INFO - Step 2: Running docker-compose up...
+2025-11-17 04:51:05,939 - INFO - Fetching registry token from http://localhost:8000/get-token
+2025-11-17 04:51:05,941 - INFO - Token fetched successfully, logging into registry...
+2025-11-17 04:51:16,574 - INFO - Received shutdown signal (Ctrl+C)
+2025-11-17 04:51:16,575 - INFO - Stopping Version Monitor
+2025-11-17 04:52:53,715 - INFO - Initialized VersionMonitor
+2025-11-17 04:52:53,715 - INFO - Base URL: http://localhost:8000
+2025-11-17 04:52:53,715 - INFO - Check interval: 600 seconds
+2025-11-17 04:52:53,715 - INFO - Docker network: app-network
+2025-11-17 04:52:53,715 - INFO - Starting Version Monitor
+2025-11-17 04:52:53,715 - INFO - Will check every 10.0 minutes
+2025-11-17 04:52:53,715 - INFO - === Check cycle started at 2025-11-17 04:52:53.715652 ===
+2025-11-17 04:52:53,715 - INFO - Loaded 1 stored versions
+2025-11-17 04:52:53,715 - INFO - Fetching versions from http://localhost:8000/get-latest-versions
+2025-11-17 04:52:53,717 - INFO - Fetched 2 versions from API
+2025-11-17 04:52:53,717 - INFO - New image detected: nm-svc-a (version v1.0.3)
+2025-11-17 04:52:53,718 - INFO - New image detected: nm-svc-b (version v1.0.3)
+2025-11-17 04:52:53,718 - INFO - Total updates found: 2
+2025-11-17 04:52:53,718 - INFO -   - nm-svc-a: none -> v1.0.3
+2025-11-17 04:52:53,718 - INFO -   - nm-svc-b: none -> v1.0.3
+2025-11-17 04:52:53,718 - INFO - ============================================================
+2025-11-17 04:52:53,718 - INFO - TRIGGERING DEPLOYMENT
+2025-11-17 04:52:53,718 - INFO - ============================================================
+2025-11-17 04:52:53,718 - INFO - Deploying 2 images:
+2025-11-17 04:52:53,718 - INFO -   - nm-svc-a: v1.0.3 (asia-south1-docker.pkg.dev/policybazaarpartners/nivesh-mitra/nm-svc-a:v1.0.3)
+2025-11-17 04:52:53,718 - INFO -   - nm-svc-b: v1.0.3 (asia-south1-docker.pkg.dev/policybazaarpartners/nivesh-mitra/nm-svc-b:v1.0.3)
+2025-11-17 04:52:53,718 - INFO - Step 1: Generating docker-compose.yml from template...
+2025-11-17 04:52:53,718 - INFO - Read dummy template from docker-compose.dummy.yml
+2025-11-17 04:52:53,718 - WARNING - Placeholder '${nm-svc-a}' not found in dummy file
+2025-11-17 04:52:53,718 - WARNING - Placeholder '${nm-svc-b}' not found in dummy file
+2025-11-17 04:52:53,718 - INFO - Generated docker-compose.yml successfully
+2025-11-17 04:52:53,718 - INFO - Step 2: Running docker-compose up...
+2025-11-17 04:52:53,718 - INFO - Fetching registry token from http://localhost:8000/get-token
+2025-11-17 04:52:53,719 - INFO - Token fetched successfully, logging into registry...
+2025-11-17 04:52:56,314 - INFO - Docker registry login successful
+2025-11-17 04:52:56,314 - INFO -   Login Succeeded
+2025-11-17 04:52:56,314 - INFO - Running docker compose up -d with sudo...
+2025-11-17 04:52:56,557 - ERROR - Docker Compose failed with return code 1
+2025-11-17 04:52:56,558 - ERROR - Error: time="2025-11-17T04:52:56+05:30" level=warning msg="The \"S3_ACCESS_KEY_ID\" variable is not set. Defaulting to a blank string."
+time="2025-11-17T04:52:56+05:30" level=warning msg="The \"S3_SECRET_ACCESS_KEY\" variable is not set. Defaulting to a blank string."
+time="2025-11-17T04:52:56+05:30" level=warning msg="The \"NM_SVC_B_VERSION\" variable is not set. Defaulting to a blank string."
+time="2025-11-17T04:52:56+05:30" level=warning msg="The \"NM_SVC_A_VERSION\" variable is not set. Defaulting to a blank string."
+time="2025-11-17T04:52:56+05:30" level=warning msg="/home/abhi/calyb/deus_client/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+unable to get image 'asia-south1-docker.pkg.dev/policybazaarpartners/nivesh-mitra/nm-svc-a:': Error response from daemon: invalid reference format
+2025-11-17 04:52:56,558 - ERROR - Failed to run docker-compose. Deployment incomplete.
+2025-11-17 04:52:56,558 - INFO - ============================================================
+2025-11-17 04:52:56,558 - INFO - === Check cycle completed ===
+2025-11-17 04:52:56,558 - INFO - Sleeping for 10.0 minutes...
+2025-11-17 04:53:46,981 - INFO - Received shutdown signal (Ctrl+C)
+2025-11-17 04:53:46,981 - INFO - Stopping Version Monitor
+2025-11-17 04:53:54,562 - INFO - Initialized VersionMonitor
+2025-11-17 04:53:54,562 - INFO - Base URL: http://localhost:8000
+2025-11-17 04:53:54,562 - INFO - Check interval: 600 seconds
+2025-11-17 04:53:54,562 - INFO - Docker network: app-network
+2025-11-17 04:53:54,562 - INFO - Starting Version Monitor
+2025-11-17 04:53:54,562 - INFO - Will check every 10.0 minutes
+2025-11-17 04:53:54,562 - INFO - === Check cycle started at 2025-11-17 04:53:54.562630 ===
+2025-11-17 04:53:54,562 - INFO - Loaded 1 stored versions
+2025-11-17 04:53:54,562 - INFO - Fetching versions from http://localhost:8000/get-latest-versions
+2025-11-17 04:53:54,565 - INFO - Fetched 2 versions from API
+2025-11-17 04:53:54,565 - INFO - New image detected: nm-svc-a (version v1.0.3)
+2025-11-17 04:53:54,565 - INFO - New image detected: nm-svc-b (version v1.0.3)
+2025-11-17 04:53:54,565 - INFO - Total updates found: 2
+2025-11-17 04:53:54,565 - INFO -   - nm-svc-a: none -> v1.0.3
+2025-11-17 04:53:54,565 - INFO -   - nm-svc-b: none -> v1.0.3
+2025-11-17 04:53:54,565 - INFO - ============================================================
+2025-11-17 04:53:54,565 - INFO - TRIGGERING DEPLOYMENT
+2025-11-17 04:53:54,565 - INFO - ============================================================
+2025-11-17 04:53:54,565 - INFO - Deploying 2 images:
+2025-11-17 04:53:54,565 - INFO -   - nm-svc-a: v1.0.3 (asia-south1-docker.pkg.dev/policybazaarpartners/nivesh-mitra/nm-svc-a:v1.0.3)
+2025-11-17 04:53:54,565 - INFO -   - nm-svc-b: v1.0.3 (asia-south1-docker.pkg.dev/policybazaarpartners/nivesh-mitra/nm-svc-b:v1.0.3)
+2025-11-17 04:53:54,565 - INFO - Step 1: Generating docker-compose.yml from template...
+2025-11-17 04:53:54,565 - INFO - Read dummy template from docker-compose.dummy.yml
+2025-11-17 04:53:54,565 - WARNING - Placeholder '${nm-svc-a}' not found in dummy file
+2025-11-17 04:53:54,565 - WARNING - Placeholder '${nm-svc-b}' not found in dummy file
+2025-11-17 04:53:54,565 - INFO - Generated docker-compose.yml successfully
+2025-11-17 04:53:54,565 - INFO - Step 2: Running docker-compose up...
+2025-11-17 04:53:54,566 - INFO - Fetching registry token from http://localhost:8000/get-token
+2025-11-17 04:53:54,567 - INFO - Token fetched successfully, logging into registry...
+2025-11-17 04:53:57,165 - INFO - Docker registry login successful
+2025-11-17 04:53:57,165 - INFO -   Login Succeeded
+2025-11-17 04:53:57,165 - INFO - Running docker compose up -d with sudo...
+2025-11-17 04:53:57,263 - ERROR - Docker Compose failed with return code 1
+2025-11-17 04:53:57,264 - ERROR - Error: time="2025-11-17T04:53:57+05:30" level=warning msg="The \"NM_SVC_B_VERSION\" variable is not set. Defaulting to a blank string."
+time="2025-11-17T04:53:57+05:30" level=warning msg="The \"NM_SVC_A_VERSION\" variable is not set. Defaulting to a blank string."
+time="2025-11-17T04:53:57+05:30" level=warning msg="The \"S3_ACCESS_KEY_ID\" variable is not set. Defaulting to a blank string."
+time="2025-11-17T04:53:57+05:30" level=warning msg="The \"S3_SECRET_ACCESS_KEY\" variable is not set. Defaulting to a blank string."
+time="2025-11-17T04:53:57+05:30" level=warning msg="/home/abhi/calyb/deus_client/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+unable to get image 'asia-south1-docker.pkg.dev/policybazaarpartners/nivesh-mitra/nm-svc-b:': Error response from daemon: invalid reference format
+2025-11-17 04:53:57,264 - ERROR - Failed to run docker-compose. Deployment incomplete.
+2025-11-17 04:53:57,264 - INFO - ============================================================
+2025-11-17 04:53:57,264 - INFO - === Check cycle completed ===
+2025-11-17 04:53:57,264 - INFO - Sleeping for 10.0 minutes...
+2025-11-17 04:54:12,242 - INFO - Received shutdown signal (Ctrl+C)
+2025-11-17 04:54:12,242 - INFO - Stopping Version Monitor
+2025-11-17 04:56:15,644 - INFO - Initialized VersionMonitor
+2025-11-17 04:56:15,644 - INFO - Base URL: http://localhost:8000
+2025-11-17 04:56:15,644 - INFO - Check interval: 600 seconds
+2025-11-17 04:56:15,644 - INFO - Docker network: app-network
+2025-11-17 04:56:15,644 - INFO - Starting Version Monitor
+2025-11-17 04:56:15,644 - INFO - Will check every 10.0 minutes
+2025-11-17 04:56:15,644 - INFO - === Check cycle started at 2025-11-17 04:56:15.644247 ===
+2025-11-17 04:56:15,644 - INFO - Loaded 1 stored versions
+2025-11-17 04:56:15,644 - INFO - Fetching versions from http://localhost:8000/get-latest-versions
+2025-11-17 04:56:15,646 - INFO - Fetched 2 versions from API
+2025-11-17 04:56:15,646 - INFO - New image detected: nm-svc-a (version v1.0.3)
+2025-11-17 04:56:15,646 - INFO - New image detected: nm-svc-b (version v1.0.3)
+2025-11-17 04:56:15,646 - INFO - Total updates found: 2
+2025-11-17 04:56:15,646 - INFO -   - nm-svc-a: none -> v1.0.3
+2025-11-17 04:56:15,646 - INFO -   - nm-svc-b: none -> v1.0.3
+2025-11-17 04:56:15,646 - INFO - ============================================================
+2025-11-17 04:56:15,646 - INFO - TRIGGERING DEPLOYMENT
+2025-11-17 04:56:15,646 - INFO - ============================================================
+2025-11-17 04:56:15,646 - INFO - Deploying 2 images:
+2025-11-17 04:56:15,646 - INFO -   - nm-svc-a: v1.0.3 (asia-south1-docker.pkg.dev/policybazaarpartners/nivesh-mitra/nm-svc-a:v1.0.3)
+2025-11-17 04:56:15,646 - INFO -   - nm-svc-b: v1.0.3 (asia-south1-docker.pkg.dev/policybazaarpartners/nivesh-mitra/nm-svc-b:v1.0.3)
+2025-11-17 04:56:15,646 - INFO - Step 1: Generating docker-compose.yml from template...
+2025-11-17 04:56:15,646 - INFO - Read dummy template from docker-compose.dummy.yml
+2025-11-17 04:56:15,646 - WARNING - Placeholder '${nm-svc-a}' not found in dummy file
+2025-11-17 04:56:15,646 - WARNING - Placeholder '${nm-svc-b}' not found in dummy file
+2025-11-17 04:56:15,646 - INFO - Generated docker-compose.yml successfully
+2025-11-17 04:56:15,646 - INFO - Step 2: Running docker-compose up...
+2025-11-17 04:56:15,646 - INFO - Fetching registry token from http://localhost:8000/get-token
+2025-11-17 04:56:15,647 - INFO - Token fetched successfully, logging into registry...
+2025-11-17 04:56:18,116 - INFO - Docker registry login successful
+2025-11-17 04:56:18,117 - INFO -   Login Succeeded
+2025-11-17 04:56:18,117 - INFO - Running docker compose up -d with sudo...
+2025-11-17 04:56:18,220 - ERROR - Docker Compose failed with return code 1
+2025-11-17 04:56:18,220 - ERROR - Error: time="2025-11-17T04:56:18+05:30" level=warning msg="The \"NM_SVC_A_VERSION\" variable is not set. Defaulting to a blank string."
+time="2025-11-17T04:56:18+05:30" level=warning msg="The \"S3_ACCESS_KEY_ID\" variable is not set. Defaulting to a blank string."
+time="2025-11-17T04:56:18+05:30" level=warning msg="The \"S3_SECRET_ACCESS_KEY\" variable is not set. Defaulting to a blank string."
+time="2025-11-17T04:56:18+05:30" level=warning msg="The \"NM_SVC_B_VERSION\" variable is not set. Defaulting to a blank string."
+time="2025-11-17T04:56:18+05:30" level=warning msg="/home/abhi/calyb/deus_client/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+unable to get image 'asia-south1-docker.pkg.dev/policybazaarpartners/nivesh-mitra/nm-svc-a:': Error response from daemon: invalid reference format
+2025-11-17 04:56:18,220 - ERROR - Failed to run docker-compose. Deployment incomplete.
+2025-11-17 04:56:18,220 - INFO - ============================================================
+2025-11-17 04:56:18,220 - INFO - === Check cycle completed ===
+2025-11-17 04:56:18,221 - INFO - Sleeping for 10.0 minutes...
+2025-11-17 04:58:15,335 - INFO - Received shutdown signal (Ctrl+C)
+2025-11-17 04:58:15,335 - INFO - Stopping Version Monitor
+2025-11-17 04:58:18,325 - INFO - Initialized VersionMonitor
+2025-11-17 04:58:18,325 - INFO - Base URL: http://localhost:8000
+2025-11-17 04:58:18,325 - INFO - Check interval: 600 seconds
+2025-11-17 04:58:18,325 - INFO - Docker network: app-network
+2025-11-17 04:58:18,325 - INFO - Starting Version Monitor
+2025-11-17 04:58:18,325 - INFO - Will check every 10.0 minutes
+2025-11-17 04:58:18,325 - INFO - === Check cycle started at 2025-11-17 04:58:18.325462 ===
+2025-11-17 04:58:18,325 - INFO - Loaded 1 stored versions
+2025-11-17 04:58:18,325 - INFO - Fetching versions from http://localhost:8000/get-latest-versions
+2025-11-17 04:58:18,327 - INFO - Fetched 2 versions from API
+2025-11-17 04:58:18,327 - INFO - New image detected: nm-svc-a (version v1.0.3)
+2025-11-17 04:58:18,328 - INFO - New image detected: nm-svc-b (version v1.0.3)
+2025-11-17 04:58:18,328 - INFO - Total updates found: 2
+2025-11-17 04:58:18,328 - INFO -   - nm-svc-a: none -> v1.0.3
+2025-11-17 04:58:18,328 - INFO -   - nm-svc-b: none -> v1.0.3
+2025-11-17 04:58:18,328 - INFO - ============================================================
+2025-11-17 04:58:18,328 - INFO - TRIGGERING DEPLOYMENT
+2025-11-17 04:58:18,328 - INFO - ============================================================
+2025-11-17 04:58:18,328 - INFO - Deploying 2 images:
+2025-11-17 04:58:18,328 - INFO -   - nm-svc-a: v1.0.3 (asia-south1-docker.pkg.dev/policybazaarpartners/nivesh-mitra/nm-svc-a:v1.0.3)
+2025-11-17 04:58:18,328 - INFO -   - nm-svc-b: v1.0.3 (asia-south1-docker.pkg.dev/policybazaarpartners/nivesh-mitra/nm-svc-b:v1.0.3)
+2025-11-17 04:58:18,328 - INFO - Step 1: Generating docker-compose.yml from template...
+2025-11-17 04:58:18,328 - INFO - Read dummy template from docker-compose.dummy.yml
+2025-11-17 04:58:18,328 - INFO - Replaced 1 occurrence(s) of '${nm-svc-a}' with 'asia-south1-docker.pkg.dev/policybazaarpartners/nivesh-mitra/nm-svc-a:v1.0.3'
+2025-11-17 04:58:18,328 - INFO - Replaced 1 occurrence(s) of '${nm-svc-b}' with 'asia-south1-docker.pkg.dev/policybazaarpartners/nivesh-mitra/nm-svc-b:v1.0.3'
+2025-11-17 04:58:18,328 - INFO - Generated docker-compose.yml successfully
+2025-11-17 04:58:18,328 - INFO - Step 2: Running docker-compose up...
+2025-11-17 04:58:18,328 - INFO - Fetching registry token from http://localhost:8000/get-token
+2025-11-17 04:58:18,330 - INFO - Token fetched successfully, logging into registry...
+2025-11-17 04:58:20,552 - INFO - Docker registry login successful
+2025-11-17 04:58:20,552 - INFO -   Login Succeeded
+2025-11-17 04:58:20,553 - INFO - Running docker compose up -d with sudo...
+2025-11-17 04:58:20,649 - ERROR - Docker Compose failed with return code 1
+2025-11-17 04:58:20,649 - ERROR - Error: time="2025-11-17T04:58:20+05:30" level=warning msg="The \"S3_ACCESS_KEY_ID\" variable is not set. Defaulting to a blank string."
+time="2025-11-17T04:58:20+05:30" level=warning msg="The \"S3_SECRET_ACCESS_KEY\" variable is not set. Defaulting to a blank string."
+time="2025-11-17T04:58:20+05:30" level=warning msg="/home/abhi/calyb/deus_client/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+unable to get image 'asia-south1-docker.pkg.dev/policybazaarpartners/nivesh-mitra/nm-svc-b:asia-south1-docker.pkg.dev/policybazaarpartners/nivesh-mitra/nm-svc-b:v1.0.3': Error response from daemon: invalid reference format
+2025-11-17 04:58:20,650 - ERROR - Failed to run docker-compose. Deployment incomplete.
+2025-11-17 04:58:20,650 - INFO - ============================================================
+2025-11-17 04:58:20,650 - INFO - === Check cycle completed ===
+2025-11-17 04:58:20,650 - INFO - Sleeping for 10.0 minutes...
+2025-11-17 04:59:52,882 - INFO - Received shutdown signal (Ctrl+C)
+2025-11-17 04:59:52,882 - INFO - Stopping Version Monitor
+2025-11-17 04:59:55,846 - INFO - Initialized VersionMonitor
+2025-11-17 04:59:55,846 - INFO - Base URL: http://localhost:8000
+2025-11-17 04:59:55,846 - INFO - Check interval: 600 seconds
+2025-11-17 04:59:55,846 - INFO - Docker network: app-network
+2025-11-17 04:59:55,846 - INFO - Starting Version Monitor
+2025-11-17 04:59:55,846 - INFO - Will check every 10.0 minutes
+2025-11-17 04:59:55,846 - INFO - === Check cycle started at 2025-11-17 04:59:55.846927 ===
+2025-11-17 04:59:55,846 - INFO - Loaded 1 stored versions
+2025-11-17 04:59:55,847 - INFO - Fetching versions from http://localhost:8000/get-latest-versions
+2025-11-17 04:59:55,849 - INFO - Fetched 2 versions from API
+2025-11-17 04:59:55,849 - INFO - New image detected: nm-svc-a (version v1.0.3)
+2025-11-17 04:59:55,849 - INFO - New image detected: nm-svc-b (version v1.0.3)
+2025-11-17 04:59:55,849 - INFO - Total updates found: 2
+2025-11-17 04:59:55,849 - INFO -   - nm-svc-a: none -> v1.0.3
+2025-11-17 04:59:55,849 - INFO -   - nm-svc-b: none -> v1.0.3
+2025-11-17 04:59:55,849 - INFO - ============================================================
+2025-11-17 04:59:55,849 - INFO - TRIGGERING DEPLOYMENT
+2025-11-17 04:59:55,849 - INFO - ============================================================
+2025-11-17 04:59:55,849 - INFO - Deploying 2 images:
+2025-11-17 04:59:55,849 - INFO -   - nm-svc-a: v1.0.3 (asia-south1-docker.pkg.dev/policybazaarpartners/nivesh-mitra/nm-svc-a:v1.0.3)
+2025-11-17 04:59:55,849 - INFO -   - nm-svc-b: v1.0.3 (asia-south1-docker.pkg.dev/policybazaarpartners/nivesh-mitra/nm-svc-b:v1.0.3)
+2025-11-17 04:59:55,849 - INFO - Step 1: Generating docker-compose.yml from template...
+2025-11-17 04:59:55,849 - INFO - Read dummy template from docker-compose.dummy.yml
+2025-11-17 04:59:55,849 - INFO - Replaced 1 occurrence(s) of '${nm-svc-a}' with 'asia-south1-docker.pkg.dev/policybazaarpartners/nivesh-mitra/nm-svc-a:v1.0.3'
+2025-11-17 04:59:55,849 - INFO - Replaced 1 occurrence(s) of '${nm-svc-b}' with 'asia-south1-docker.pkg.dev/policybazaarpartners/nivesh-mitra/nm-svc-b:v1.0.3'
+2025-11-17 04:59:55,849 - INFO - Generated docker-compose.yml successfully
+2025-11-17 04:59:55,849 - INFO - Step 2: Running docker-compose up...
+2025-11-17 04:59:55,849 - INFO - Fetching registry token from http://localhost:8000/get-token
+2025-11-17 04:59:55,851 - INFO - Token fetched successfully, logging into registry...
+2025-11-17 04:59:57,973 - INFO - Docker registry login successful
+2025-11-17 04:59:57,973 - INFO -   Login Succeeded
+2025-11-17 04:59:57,973 - INFO - Running docker compose up -d with sudo...
+2025-11-17 04:59:59,007 - ERROR - Docker Compose failed with return code 1
+2025-11-17 04:59:59,007 - ERROR - Error: time="2025-11-17T04:59:58+05:30" level=warning msg="The \"S3_ACCESS_KEY_ID\" variable is not set. Defaulting to a blank string."
+time="2025-11-17T04:59:58+05:30" level=warning msg="The \"S3_SECRET_ACCESS_KEY\" variable is not set. Defaulting to a blank string."
+time="2025-11-17T04:59:58+05:30" level=warning msg="/home/abhi/calyb/deus_client/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+ nm-svc-a Pulling 
+ nginx Pulling 
+ nm-svc-b Pulling 
+ loki Pulling 
+ redis Pulling 
+ERROR: (gcloud.auth.docker-helper) There was a problem refreshing your current auth tokens: Reauthentication failed. cannot prompt during non-interactive execution.
+Please run:
+
+  $ gcloud auth login
+
+to obtain new credentials.
+
+If you have already logged in with a different account, run:
+
+  $ gcloud config set account ACCOUNT
+
+to select an already authenticated account to use.
+ nginx  Interrupted
+ redis  Interrupted
+ loki  Interrupted
+ERROR: (gcloud.auth.docker-helper) There was a problem refreshing your current auth tokens: Reauthentication failed. cannot prompt during non-interactive execution.
+Please run:
+
+  $ gcloud auth login
+
+to obtain new credentials.
+
+If you have already logged in with a different account, run:
+
+  $ gcloud config set account ACCOUNT
+
+to select an already authenticated account to use.
+error getting credentials - err: exit status 1, out: ``
+2025-11-17 04:59:59,007 - ERROR - Failed to run docker-compose. Deployment incomplete.
+2025-11-17 04:59:59,007 - INFO - ============================================================
+2025-11-17 04:59:59,007 - INFO - === Check cycle completed ===
+2025-11-17 04:59:59,007 - INFO - Sleeping for 10.0 minutes...
+2025-11-17 05:00:22,270 - INFO - Received shutdown signal (Ctrl+C)
+2025-11-17 05:00:22,270 - INFO - Stopping Version Monitor
+2025-11-17 05:01:22,994 - INFO - Initialized VersionMonitor
+2025-11-17 05:01:22,994 - INFO - Base URL: http://localhost:8000
+2025-11-17 05:01:22,994 - INFO - Check interval: 600 seconds
+2025-11-17 05:01:22,994 - INFO - Docker network: app-network
+2025-11-17 05:01:22,994 - INFO - Starting Version Monitor
+2025-11-17 05:01:22,994 - INFO - Will check every 10.0 minutes
+2025-11-17 05:01:22,994 - INFO - === Check cycle started at 2025-11-17 05:01:22.994541 ===
+2025-11-17 05:01:22,994 - INFO - Loaded 1 stored versions
+2025-11-17 05:01:22,994 - INFO - Fetching versions from http://localhost:8000/get-latest-versions
+2025-11-17 05:01:22,996 - INFO - Fetched 2 versions from API
+2025-11-17 05:01:22,997 - INFO - New image detected: nm-svc-a (version v1.0.3)
+2025-11-17 05:01:22,997 - INFO - New image detected: nm-svc-b (version v1.0.3)
+2025-11-17 05:01:22,997 - INFO - Total updates found: 2
+2025-11-17 05:01:22,997 - INFO -   - nm-svc-a: none -> v1.0.3
+2025-11-17 05:01:22,997 - INFO -   - nm-svc-b: none -> v1.0.3
+2025-11-17 05:01:22,997 - INFO - ============================================================
+2025-11-17 05:01:22,997 - INFO - TRIGGERING DEPLOYMENT
+2025-11-17 05:01:22,997 - INFO - ============================================================
+2025-11-17 05:01:22,997 - INFO - Deploying 2 images:
+2025-11-17 05:01:22,997 - INFO -   - nm-svc-a: v1.0.3 (asia-south1-docker.pkg.dev/policybazaarpartners/nivesh-mitra/nm-svc-a:v1.0.3)
+2025-11-17 05:01:22,997 - INFO -   - nm-svc-b: v1.0.3 (asia-south1-docker.pkg.dev/policybazaarpartners/nivesh-mitra/nm-svc-b:v1.0.3)
+2025-11-17 05:01:22,997 - INFO - Step 1: Generating docker-compose.yml from template...
+2025-11-17 05:01:22,997 - INFO - Read dummy template from docker-compose.dummy.yml
+2025-11-17 05:01:22,997 - INFO - Replaced 1 occurrence(s) of '${nm-svc-a}' with 'asia-south1-docker.pkg.dev/policybazaarpartners/nivesh-mitra/nm-svc-a:v1.0.3'
+2025-11-17 05:01:22,997 - INFO - Replaced 1 occurrence(s) of '${nm-svc-b}' with 'asia-south1-docker.pkg.dev/policybazaarpartners/nivesh-mitra/nm-svc-b:v1.0.3'
+2025-11-17 05:01:22,997 - INFO - Generated docker-compose.yml successfully
+2025-11-17 05:01:22,997 - INFO - Step 2: Running docker-compose up...
+2025-11-17 05:01:22,997 - INFO - Fetching registry token from http://localhost:8000/get-token
+2025-11-17 05:01:22,998 - INFO - Token fetched successfully, logging into registry...
+2025-11-17 05:01:25,478 - INFO - Docker registry login successful
+2025-11-17 05:01:25,478 - INFO -   Login Succeeded
+2025-11-17 05:01:25,478 - INFO - Running docker compose up -d with sudo...
+2025-11-17 05:01:26,467 - ERROR - Docker Compose failed with return code 1
+2025-11-17 05:01:26,467 - ERROR - Error: time="2025-11-17T05:01:25+05:30" level=warning msg="The \"S3_ACCESS_KEY_ID\" variable is not set. Defaulting to a blank string."
+time="2025-11-17T05:01:25+05:30" level=warning msg="The \"S3_SECRET_ACCESS_KEY\" variable is not set. Defaulting to a blank string."
+time="2025-11-17T05:01:25+05:30" level=warning msg="/home/abhi/calyb/deus_client/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+ nm-svc-b Pulling 
+ redis Pulling 
+ nm-svc-a Pulling 
+ nginx Pulling 
+ loki Pulling 
+ERROR: (gcloud.auth.docker-helper) There was a problem refreshing your current auth tokens: Reauthentication failed. cannot prompt during non-interactive execution.
+Please run:
+
+  $ gcloud auth login
+
+to obtain new credentials.
+
+If you have already logged in with a different account, run:
+
+  $ gcloud config set account ACCOUNT
+
+to select an already authenticated account to use.
+ loki  Interrupted
+ redis  Interrupted
+ nginx  Interrupted
+ERROR: (gcloud.auth.docker-helper) There was a problem refreshing your current auth tokens: Reauthentication failed. cannot prompt during non-interactive execution.
+Please run:
+
+  $ gcloud auth login
+
+to obtain new credentials.
+
+If you have already logged in with a different account, run:
+
+  $ gcloud config set account ACCOUNT
+
+to select an already authenticated account to use.
+error getting credentials - err: exit status 1, out: ``
+2025-11-17 05:01:26,467 - ERROR - Failed to run docker-compose. Deployment incomplete.
+2025-11-17 05:01:26,467 - INFO - ============================================================
+2025-11-17 05:01:26,467 - INFO - === Check cycle completed ===
+2025-11-17 05:01:26,467 - INFO - Sleeping for 10.0 minutes...
+2025-11-17 07:44:22,689 - INFO - Received shutdown signal (Ctrl+C)
+2025-11-17 07:44:22,689 - INFO - Stopping Version Monitor
+2025-11-17 07:44:26,603 - INFO - Initialized VersionMonitor
+2025-11-17 07:44:26,603 - INFO - Base URL: http://localhost:8000
+2025-11-17 07:44:26,603 - INFO - Check interval: 600 seconds
+2025-11-17 07:44:26,603 - INFO - Docker network: app-network
+2025-11-17 07:44:26,603 - INFO - Starting Version Monitor
+2025-11-17 07:44:26,603 - INFO - Will check every 10.0 minutes
+2025-11-17 07:44:26,603 - INFO - === Check cycle started at 2025-11-17 07:44:26.603613 ===
+2025-11-17 07:44:26,603 - INFO - Loaded 1 stored versions
+2025-11-17 07:44:26,603 - INFO - Fetching versions from http://localhost:8000/get-latest-versions
+2025-11-17 07:44:26,607 - INFO - Fetched 2 versions from API
+2025-11-17 07:44:26,607 - INFO - New image detected: nm-svc-a (version v1.0.3)
+2025-11-17 07:44:26,607 - INFO - New image detected: nm-svc-b (version v1.0.3)
+2025-11-17 07:44:26,607 - INFO - Total updates found: 2
+2025-11-17 07:44:26,607 - INFO -   - nm-svc-a: none -> v1.0.3
+2025-11-17 07:44:26,607 - INFO -   - nm-svc-b: none -> v1.0.3
+2025-11-17 07:44:26,607 - INFO - ============================================================
+2025-11-17 07:44:26,607 - INFO - TRIGGERING DEPLOYMENT
+2025-11-17 07:44:26,607 - INFO - ============================================================
+2025-11-17 07:44:26,607 - INFO - Deploying 2 images:
+2025-11-17 07:44:26,607 - INFO -   - nm-svc-a: v1.0.3 (asia-south1-docker.pkg.dev/policybazaarpartners/nivesh-mitra/nm-svc-a:v1.0.3)
+2025-11-17 07:44:26,607 - INFO -   - nm-svc-b: v1.0.3 (asia-south1-docker.pkg.dev/policybazaarpartners/nivesh-mitra/nm-svc-b:v1.0.3)
+2025-11-17 07:44:26,607 - INFO - Step 1: Generating docker-compose.yml from template...
+2025-11-17 07:44:26,607 - INFO - Read dummy template from docker-compose.dummy.yml
+2025-11-17 07:44:26,607 - INFO - Replaced 1 occurrence(s) of '${nm-svc-a}' with 'asia-south1-docker.pkg.dev/policybazaarpartners/nivesh-mitra/nm-svc-a:v1.0.3'
+2025-11-17 07:44:26,607 - INFO - Replaced 1 occurrence(s) of '${nm-svc-b}' with 'asia-south1-docker.pkg.dev/policybazaarpartners/nivesh-mitra/nm-svc-b:v1.0.3'
+2025-11-17 07:44:26,608 - INFO - Generated docker-compose.yml successfully
+2025-11-17 07:44:26,608 - INFO - Step 2: Running docker-compose up...
+2025-11-17 07:44:26,608 - INFO - Fetching registry token from http://localhost:8000/get-token
+2025-11-17 07:44:26,610 - INFO - Token fetched successfully, logging into registry...
+2025-11-17 07:44:28,021 - ERROR - Docker login failed with return code 1
+2025-11-17 07:44:28,021 - ERROR - Error: Error response from daemon: Get "https://asia-south1-docker.pkg.dev/v2/": unauthorized: authentication failed
+2025-11-17 07:44:28,022 - ERROR - Docker registry login failed. Aborting deployment.
+2025-11-17 07:44:28,022 - ERROR - Failed to run docker-compose. Deployment incomplete.
+2025-11-17 07:44:28,022 - INFO - ============================================================
+2025-11-17 07:44:28,022 - INFO - === Check cycle completed ===
+2025-11-17 07:44:28,022 - INFO - Sleeping for 10.0 minutes...
+2025-11-17 07:44:40,968 - INFO - Received shutdown signal (Ctrl+C)
+2025-11-17 07:44:40,969 - INFO - Stopping Version Monitor
+2025-11-17 07:46:55,719 - INFO - Initialized VersionMonitor
+2025-11-17 07:46:55,719 - INFO - Base URL: http://localhost:8000
+2025-11-17 07:46:55,720 - INFO - Check interval: 600 seconds
+2025-11-17 07:46:55,720 - INFO - Docker network: app-network
+2025-11-17 07:46:55,720 - INFO - Starting Version Monitor
+2025-11-17 07:46:55,720 - INFO - Will check every 10.0 minutes
+2025-11-17 07:46:55,720 - INFO - === Check cycle started at 2025-11-17 07:46:55.720150 ===
+2025-11-17 07:46:55,720 - INFO - Loaded 1 stored versions
+2025-11-17 07:46:55,720 - INFO - Fetching versions from http://localhost:8000/get-latest-versions
+2025-11-17 07:46:55,724 - INFO - Fetched 2 versions from API
+2025-11-17 07:46:55,724 - INFO - New image detected: nm-svc-a (version v1.0.3)
+2025-11-17 07:46:55,724 - INFO - New image detected: nm-svc-b (version v1.0.3)
+2025-11-17 07:46:55,724 - INFO - Total updates found: 2
+2025-11-17 07:46:55,724 - INFO -   - nm-svc-a: none -> v1.0.3
+2025-11-17 07:46:55,724 - INFO -   - nm-svc-b: none -> v1.0.3
+2025-11-17 07:46:55,724 - INFO - ============================================================
+2025-11-17 07:46:55,724 - INFO - TRIGGERING DEPLOYMENT
+2025-11-17 07:46:55,724 - INFO - ============================================================
+2025-11-17 07:46:55,724 - INFO - Deploying 2 images:
+2025-11-17 07:46:55,724 - INFO -   - nm-svc-a: v1.0.3 (asia-south1-docker.pkg.dev/policybazaarpartners/nivesh-mitra/nm-svc-a:v1.0.3)
+2025-11-17 07:46:55,724 - INFO -   - nm-svc-b: v1.0.3 (asia-south1-docker.pkg.dev/policybazaarpartners/nivesh-mitra/nm-svc-b:v1.0.3)
+2025-11-17 07:46:55,724 - INFO - Step 1: Generating docker-compose.yml from template...
+2025-11-17 07:46:55,724 - INFO - Read dummy template from docker-compose.dummy.yml
+2025-11-17 07:46:55,724 - INFO - Replaced 1 occurrence(s) of '${nm-svc-a}' with 'asia-south1-docker.pkg.dev/policybazaarpartners/nivesh-mitra/nm-svc-a:v1.0.3'
+2025-11-17 07:46:55,724 - INFO - Replaced 1 occurrence(s) of '${nm-svc-b}' with 'asia-south1-docker.pkg.dev/policybazaarpartners/nivesh-mitra/nm-svc-b:v1.0.3'
+2025-11-17 07:46:55,724 - INFO - Generated docker-compose.yml successfully
+2025-11-17 07:46:55,724 - INFO - Step 2: Running docker-compose up...
+2025-11-17 07:46:55,724 - INFO - Fetching registry token from http://localhost:8000/get-token
+2025-11-17 07:46:55,727 - INFO - Token fetched successfully, logging into registry...
+2025-11-17 07:46:58,175 - INFO - Docker registry login successful
+2025-11-17 07:46:58,176 - INFO -   Login Succeeded
+2025-11-17 07:46:58,176 - INFO - Running docker compose up -d with sudo...
+2025-11-17 07:46:59,186 - ERROR - Docker Compose failed with return code 1
+2025-11-17 07:46:59,186 - ERROR - Error: time="2025-11-17T07:46:58+05:30" level=warning msg="The \"S3_ACCESS_KEY_ID\" variable is not set. Defaulting to a blank string."
+time="2025-11-17T07:46:58+05:30" level=warning msg="The \"S3_SECRET_ACCESS_KEY\" variable is not set. Defaulting to a blank string."
+time="2025-11-17T07:46:58+05:30" level=warning msg="/home/abhi/calyb/deus_client/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+ loki Pulling 
+ nm-svc-b Pulling 
+ nginx Pulling 
+ nm-svc-a Pulling 
+ redis Pulling 
+ERROR: (gcloud.auth.docker-helper) There was a problem refreshing your current auth tokens: Reauthentication failed. cannot prompt during non-interactive execution.
+Please run:
+
+  $ gcloud auth login
+
+to obtain new credentials.
+
+If you have already logged in with a different account, run:
+
+  $ gcloud config set account ACCOUNT
+
+to select an already authenticated account to use.
+ERROR: (gcloud.auth.docker-helper) There was a problem refreshing your current auth tokens: Reauthentication failed. cannot prompt during non-interactive execution.
+Please run:
+
+  $ gcloud auth login
+
+to obtain new credentials.
+
+If you have already logged in with a different account, run:
+
+  $ gcloud config set account ACCOUNT
+
+to select an already authenticated account to use.
+ redis  Interrupted
+ loki  Interrupted
+ nginx  Interrupted
+error getting credentials - err: exit status 1, out: ``
+2025-11-17 07:46:59,186 - ERROR - Failed to run docker-compose. Deployment incomplete.
+2025-11-17 07:46:59,186 - INFO - ============================================================
+2025-11-17 07:46:59,187 - INFO - === Check cycle completed ===
+2025-11-17 07:46:59,187 - INFO - Sleeping for 10.0 minutes...
+2025-11-17 07:48:54,212 - INFO - Received shutdown signal (Ctrl+C)
+2025-11-17 07:48:54,213 - INFO - Stopping Version Monitor
