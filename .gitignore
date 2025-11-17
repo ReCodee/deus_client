@@ -1,2 +1,5 @@
-.venv/
 .env
+.venv/
+monitor.log
+docker-compose.yml
+.gitignore
